@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi there, I'm Daniel! 👋
+I'm a **Digital Technology and Multimedia** student at **UPV** (Valencia), combining academic research with practical development in software security and embedded systems.
 
-<!--
-**dtavgragit/dtavgragit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+#### 🛠️ Technical Stack
+* **Languages:** Python, C++, JavaScript.
+* **Focus:** Cybersecurity, DRM Systems, IoT & Sensors (M5Stack/Arduino).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🚀 Featured Projects
+
+| 🐍 **Secure Systems (Python)** | 🧭 **Embedded Engineering (C++)** |
+|:---:|:---:|
+| [**Secure Media Delivery System**](https://github.com/dtavgragit/Secure-Media-Delivery-System) | [**M5Stack Advanced Compass**](https://github.com/dtavgragit/M5Stack-BMM150-Compass) |
+| A complete DRM simulation using **TCP Sockets** and **RSA/AES Cryptography**. Includes License Servers and dynamic watermarking. | A digital compass implementation for **ESP32** using **I2C sensors**, trigonometric rendering, and circular buffers. |
+
+---
+*Open to AI training and code evaluation opportunities.*
