@@ -1,5 +1,5 @@
 ### Hi there, I'm Daniel! 👋
-I'm a **Digital Technology and Multimedia** student at **UPV** (Valencia), combining academic research with practical development in software security and embedded systems.
+I'm a **Digital Technology and Multimedia** student at **UPV** (Valencia), combining academic research with practical development in software security and embedded systems. I'm going to upload my class assignments from different subjects, and personal projects too.
 
 ---
 
